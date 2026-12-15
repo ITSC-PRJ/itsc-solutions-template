@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ITSC Solutions · Team Webapp",
-  description: "Khung khởi đầu Next.js + Tailwind + shadcn/ui + Supabase cho đội thi ITSC Solutions.",
+  title: "ITSC Commit · Team Webapp",
+  description: "Khung khởi đầu Next.js + Tailwind + shadcn/ui + Supabase cho đội thi ITSC Commit.",
 };
 
 export default function RootLayout({

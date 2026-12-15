@@ -9,7 +9,7 @@ export default function HomePage() {
     <main className="mx-auto flex min-h-screen max-w-3xl flex-col justify-center gap-6 px-6 py-12">
       <div className="space-y-2">
         <p className="text-sm font-medium text-muted-foreground">
-          ITSC Solutions · Mini-Project Template
+          ITSC Commit · Mini-Project Template
         </p>
         <h1 className="text-3xl font-bold tracking-tight">
           Khung Webapp đã sẵn sàng

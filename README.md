@@ -1,4 +1,4 @@
-# ITSC Solutions · Template Webapp Đội Thi
+# ITSC Commit · Template Webapp Đội Thi
 
 > **Tech stack chuẩn:** Next.js 15 (App Router) · TypeScript · Tailwind CSS · shadcn/ui · Supabase · Vercel.
 > Template này được cấu hình sẵn để đội 4 thành viên clone về là chạy được ngay và vibe code có kỷ luật theo đúng quy chế cuộc thi.

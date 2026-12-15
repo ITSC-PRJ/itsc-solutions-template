@@ -1,6 +1,6 @@
 # AGENTS.md — Hướng dẫn cho AI Coding Assistant
 
-File này định nghĩa ngữ cảnh, kiến trúc và quy tắc bắt buộc cho AI agent khi vibe code trong repo của đội (cuộc thi **ITSC Solutions**).
+File này định nghĩa ngữ cảnh, kiến trúc và quy tắc bắt buộc cho AI agent khi vibe code trong repo của đội (cuộc thi **ITSC Commit**).
 
 ## 1. Ngữ cảnh & Tech Stack cố định
 - **Framework:** Next.js 15 (App Router, thư mục `src/app/`), TypeScript (`strict: true`).
